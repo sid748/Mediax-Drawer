@@ -1,0 +1,2 @@
+- [x] Update script.js: Make hamburger button toggle the mobile menu and add 'active' class to hamburger. Add event listeners to mobile-links to close menu on click.
+- [x] Update style.css: Add transition to .mobile-inner for slide-down animation. Add .hamburger.active styles to animate spans into an "X".

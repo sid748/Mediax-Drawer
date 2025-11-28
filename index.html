@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediaX Navigation</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar text-center py-2">
+    MediaX proudly wins the Startup of the Year award at the IIFA Awards!
+  </div>
+
+  <!-- Header -->
+  <header class="sticky-top bg-white border-bottom">
+    <nav class="container d-flex justify-content-between align-items-center py-3">
+
+      <!-- LOGO -->
+      <a href="#home" class="logo fw-bold fs-3 text-primary">MediaX</a>
+
+      <!-- Desktop Menu -->
+      <ul class="d-none d-lg-flex list-unstyled mb-0 gap-4 align-items-center">
+        <li><a href="#home" class="menu-link active">Home</a></li>
+        <li><a href="#about" class="menu-link">About Us</a></li>
+        <li><a href="#solutions" class="menu-link">Solutions</a></li>
+        <li><a href="#projects" class="menu-link">Projects</a></li>
+        <li><a href="#newsroom" class="menu-link">Newsroom</a></li>
+        <li><a href="#careers" class="menu-link">Careers</a></li>
+      </ul>
+
+      <!-- Desktop CTA -->
+      <a href="#" class="btn btn-primary connect d-none d-lg-block px-4">Connect</a>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="hamburger d-lg-none">
+        <span></span><span></span><span></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobileMenu" class="mobile-menu">
+    <div class="mobile-inner">
+
+      <!-- Top Row -->
+      <div class="d-flex justify-content-between align-items-center mb-5">
+        <div class="logo fs-2 fw-bold text-primary">MediaX</div>
+        <button id="closeMenu" class="close-btn"><i class="bi bi-x-lg"></i></button>
+      </div>
+
+      <!-- Menu Items -->
+      <ul class="list-unstyled mobile-links">
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#about" class="mobile-link">About Us</a></li>
+        <li><a href="#solutions" class="mobile-link">Solutions</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#newsroom" class="mobile-link">Newsroom</a></li>
+        <li><a href="#careers" class="mobile-link">Careers</a></li>
+      </ul>
+
+      <hr class="my-4">
+
+      <!-- Social Icons -->
+      <div class="d-flex gap-3 mb-4">
+        <a href="#" class="icon-btn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="icon-btn"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="icon-btn"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="icon-btn"><i class="bi bi-telephone"></i></a>
+        <a href="#" class="icon-btn"><i class="bi bi-envelope"></i></a>
+      </div>
+
+      <a href="#" class="btn btn-primary w-100 py-3 fs-5 connect
+      
+      
+      ">Connect</a>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

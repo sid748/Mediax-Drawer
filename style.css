@@ -1,0 +1,167 @@
+/* Announcement Bar */
+.announcement-bar {
+  background: #000;
+  color: #fff;
+  font-size: 15px;
+}
+
+/* Header */
+header {
+  position: relative;
+}
+
+header.mobile-menu-active {
+  z-index: 1040;
+}
+
+/* Header Links */
+.menu-link {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.logo{
+  color:#e12726!important;
+  text-decoration: none !important;
+}
+
+.menu-link:hover,
+.menu-link.active {
+  color: #e12726;
+}
+
+/* Hamburger Button */
+.hamburger {
+  width: 35px;
+  height: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: transparent;
+  border: none;
+  padding: 0;
+  position: relative;
+  z-index: 1050;
+}
+
+.hamburger span {
+  width: 100%;
+  height: 4px;
+  background: #000;
+  border-radius: 5px;
+  transition: 0.4s;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile Drawer */
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  display: none;
+  z-index: 1030;
+}
+
+.mobile-menu.active {
+  display: block;
+  background: rgba(0,0,0,0.6);
+}
+
+.mobile-menu.active .mobile-inner {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.mobile-inner {
+  background: #fff;
+  height: 100%;
+  width: 100%;
+  padding: 40px;
+  transform: translateY(100%);
+  position: relative;
+  z-index: 1031;
+}
+
+.mobile-inner .logo,
+.mobile-inner .close-btn,
+.mobile-inner .mobile-link,
+.mobile-inner hr,
+.mobile-inner .d-flex,
+.mobile-inner .btn-primary {
+  opacity: 1;
+  transform: translateY(-15px);
+}
+
+.mobile-inner hr {
+  transform: scaleX(0);
+  transform-origin: center;
+}
+
+.connect{
+  background-color:#e12726;
+  border-color:#e12726;
+}
+
+
+@keyframes slideUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 28px;
+}
+
+/* Mobile Links */
+.mobile-links li {
+  margin-bottom: 18px;
+}
+
+.mobile-link {
+  font-size: 32px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.mobile-link:hover {
+  color: #e12726;
+  transform: translateX(8px);
+}
+
+/* Social Icons */
+.icon-btn {
+  width: 50px;
+  height: 50px;
+  border: 2px solid #ddd;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  color: #000;
+  transition: 0.3s;
+}
+
+.icon-btn:hover {
+  background: #e12726;
+  color: #fff;
+  border-color: #e12726;
+}
